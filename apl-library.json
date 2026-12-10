@@ -1,0 +1,20 @@
+{
+  "name": "deepdiff",
+  "package": "deepdiff",
+  "version": "1.0.0",
+  "title": "مكتبة deepdiff للغة APL",
+  "description": "مكتبة deepdiff للغة APL. كلمات عربية للغة APL تلف حزمة deepdiff.",
+  "entry": "deepdiff_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "deepdiff"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "deepdiff"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-deepdiff"
+}
